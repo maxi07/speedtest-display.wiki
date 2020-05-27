@@ -7,3 +7,6 @@ Yes, but will need to adjust the code and find the correct package for your disp
 
 ### Can I autostart the script on boot?
 Yes, please follow the instructions in the [wiki article.](https://github.com/maxi07/speedtest-display/wiki/Run-script-at-startup)
+
+### How is the average calculated?
+The average shows the average of the last ten tests.
