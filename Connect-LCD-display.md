@@ -14,3 +14,5 @@ This is what the GPIO setup looks like on my Pi Zero. You can also run the comma
 
 <img src="https://raw.githubusercontent.com/maxi07/speedtest-display/master/doc/GPIO.png" align="left"/>
 
+The final result should look similar to this:
+<img src="https://raw.githubusercontent.com/maxi07/speedtest-display/master/doc/wiring.JPEG" align="left"/>
