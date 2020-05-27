@@ -10,3 +10,6 @@ Yes, please follow the instructions in the [wiki article.](https://github.com/ma
 
 ### How is the average calculated?
 The average shows the average of the last ten tests.
+
+### My Pi is showing wrong results!
+Please be aware of some limitations of specific pi devices. Read more in the [wiki limitations.](https://github.com/maxi07/speedtest-display/wiki/Limitations)
