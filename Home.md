@@ -13,3 +13,6 @@ The average shows the average of the last ten tests.
 
 ### My Pi is showing wrong results!
 Please be aware of some limitations of specific pi devices. Read more in the [wiki limitations.](https://github.com/maxi07/speedtest-display/wiki/Limitations)
+
+### How big are the data packages for measurement?
+The uploaded and downloaded data can be up to 200MB, regarding to your network speed. So please keep in mind that measuring every 10 seconds can have heavy impact on your network traffic!
